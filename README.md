@@ -1,5 +1,5 @@
 # javanile (showcase)
-![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2023%3A37%3A01%20UTC-blue)
+![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--20%2014%3A11%3A56%20UTC-blue)
 ###  Docker Images :whale2:
 * [javanile/adminer](https://github.com/javanile/adminer)  - Database management in a single PHP file.
 * [javanile/backup](https://github.com/javanile/backup)  - 
@@ -69,11 +69,17 @@ Plain in-place Jekyll build action to be used in pipelines with a variety of pos
 Plain in-place Jekyll build action to be used in pipelines with a variety of possible deploy targets
 * [javanile/make-action](https://github.com/javanile/make-action)  - 
 ###  PHP Packages :elephant:
-* [javanile/behat](https://github.com/javanile/behat)  - 
-* [javanile/cron-expression](https://github.com/javanile/cron-expression)  - 
-* [javanile/ddeboer-imap](https://github.com/javanile/ddeboer-imap)  - 
+* [javanile/behat](https://github.com/javanile/behat)  - A self-contained Docker image to run Behat with no external dependencies
+A self-contained Docker image to run Behat with no external dependencies
+A self-contained Docker image to run Behat with no external dependencies
+* [javanile/cron-expression](https://github.com/javanile/cron-expression)  - CRON for PHP: Calculate the next or previous run date and determine if a CRON expression is due
+CRON for PHP: Calculate the next or previous run date and determine if a CRON expression is due
+CRON for PHP: Calculate the next or previous run date and determine if a CRON expression is due
+* [javanile/ddeboer-imap](https://github.com/javanile/ddeboer-imap)  - Object-oriented, fully tested PHP IMAP library
+Object-oriented, fully tested PHP IMAP library
+Object-oriented, fully tested PHP IMAP library
 * [javanile/define](https://github.com/javanile/define)  - 
-* [javanile/dotenv](https://github.com/javanile/dotenv)  - 
+* [javanile/dotenv](https://github.com/javanile/dotenv)  - Loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` automagically.
 * [javanile/eventy](https://github.com/javanile/eventy)  - 
 * [javanile/glossar](https://github.com/javanile/glossar)  :sleepy: - 
 * [javanile/granular](https://github.com/javanile/granular)  :sleepy: - 
@@ -119,40 +125,44 @@ Plain in-place Jekyll build action to be used in pipelines with a variety of pos
 * [javanile/vtiger-propan](https://github.com/javanile/vtiger-propan)  :sleepy: - 
 * [javanile/vtiger-psr4](https://github.com/javanile/vtiger-psr4)  :sleepy: - 
 * [javanile/vtiger-seed](https://github.com/javanile/vtiger-seed)  :sleepy: - 
-* [javanile/webrequest](https://github.com/javanile/webrequest)  - 
+* [javanile/webrequest](https://github.com/javanile/webrequest)  - Webhooks Adapter suitable for 99% of No-code scenarios
 * [javanile/webrequest-csv](https://github.com/javanile/webrequest-csv)  - 
 * [javanile/webrequest-json](https://github.com/javanile/webrequest-json)  - 
 * [javanile/wirecraft](https://github.com/javanile/wirecraft)  :sleepy: - 
-* [javanile/yaml](https://github.com/javanile/yaml)  :sleepy: - 
+* [javanile/yaml](https://github.com/javanile/yaml)  :sleepy: - Include Yaml on Yaml for PHP
 ###  NodeJS Packages :rhinoceros:
-* [javanile/boor](https://github.com/javanile/boor)  - 
+* [javanile/boor](https://github.com/javanile/boor)  - 🐮 Use only if you hate good manners
 * [javanile/centralio](https://github.com/javanile/centralio)  - 
 * [javanile/cliz](https://github.com/javanile/cliz)  - 
-* [javanile/crisp](https://github.com/javanile/crisp)  - 
-* [javanile/cronicle-client](https://github.com/javanile/cronicle-client)  - 
-* [javanile/fixedsys-css](https://github.com/javanile/fixedsys-css)  - 
+* [javanile/crisp](https://github.com/javanile/crisp)  - A simple, minimal, classless stylesheet for simple HTML pages
+* [javanile/cronicle-client](https://github.com/javanile/cronicle-client)  - Light Cronicle node client with full TypeScript support
+Light Cronicle node client with full TypeScript support
+Light Cronicle node client with full TypeScript support
+* [javanile/fixedsys-css](https://github.com/javanile/fixedsys-css)  - Fixedsys - Old Fashion Font
 * [javanile/graphql-explorer](https://github.com/javanile/graphql-explorer)  - 
 * [javanile/hostmon](https://github.com/javanile/hostmon)  - 
 * [javanile/imaphook](https://github.com/javanile/imaphook)  - 
 * [javanile/jsonform](https://github.com/javanile/jsonform)  - 
 * [javanile/lcov-sh-action](https://github.com/javanile/lcov-sh-action)  :sleepy: - 
-* [javanile/make.bat](https://github.com/javanile/make.bat)  - 
+* [javanile/make.bat](https://github.com/javanile/make.bat)  - Powerful GNU Make for Windows ignited by Docker
 * [javanile/n](https://github.com/javanile/n)  - 
 * [javanile/nestarch](https://github.com/javanile/nestarch)  - 
 * [javanile/nodejs-fu](https://github.com/javanile/nodejs-fu)  :sleepy: - 
-* [javanile/nodejs-package](https://github.com/javanile/nodejs-package)  :sleepy: - 
+* [javanile/nodejs-package](https://github.com/javanile/nodejs-package)  :sleepy: - Ready to use NodeJs skeleton's to build new module
 * [javanile/producer-docs](https://github.com/javanile/producer-docs)  - 
 * [javanile/sharp](https://github.com/javanile/sharp)  - 
 * [javanile/watch-log](https://github.com/javanile/watch-log)  :sleepy: - 
-* [javanile/webrequest-chrome-extensions](https://github.com/javanile/webrequest-chrome-extensions)  - 
+* [javanile/webrequest-chrome-extensions](https://github.com/javanile/webrequest-chrome-extensions)  - Puts a button that you can customize with your own action
+Puts a button that you can customize with your own action
+Puts a button that you can customize with your own action
 * [javanile/webrequest-ui](https://github.com/javanile/webrequest-ui)  - 
 * [javanile/websync](https://github.com/javanile/websync)  - 
-* [javanile/yamlinc](https://github.com/javanile/yamlinc)  - 
+* [javanile/yamlinc](https://github.com/javanile/yamlinc)  - Compose multiple YAML files into one with $include tag. Split Swagger/OpenAPI into multiple YAML files.
 ###  No-code/Low-code :bike:
 * [javanile/github-spreadsheet](https://github.com/javanile/github-spreadsheet)  - 
 * [javanile/ifttt](https://github.com/javanile/ifttt)  - 
 * [javanile/pixel](https://github.com/javanile/pixel)  - 
-* [javanile/webrequest-template](https://github.com/javanile/webrequest-template)  - 
+* [javanile/webrequest-template](https://github.com/javanile/webrequest-template)  - Get Started with Webrequest 💡
 ###  Websites :earth_africa:
 * [javanile/azure.javanile.org](https://github.com/javanile/azure.javanile.org)  - 
 * [javanile/binst.tk](https://github.com/javanile/binst.tk)  - 
@@ -203,27 +213,27 @@ Plain in-place Jekyll build action to be used in pipelines with a variety of pos
 * [javanile/forkfile](https://github.com/javanile/forkfile)  - 
 * [javanile/git-ahead](https://github.com/javanile/git-ahead)  - 
 * [javanile/github-showcase](https://github.com/javanile/github-showcase)  - 
-* [javanile/github-traffic](https://github.com/javanile/github-traffic)  - 
+* [javanile/github-traffic](https://github.com/javanile/github-traffic)  - 📈 GitHub Traffic Report - Generate an awesome traffic report from your repositories
 * [javanile/gitlab-report-ci](https://github.com/javanile/gitlab-report-ci)  - 
 * [javanile/glossar.javanile.org](https://github.com/javanile/glossar.javanile.org)  :sleepy: - 
 * [javanile/google-php-imap](https://github.com/javanile/google-php-imap)  - 
 * [javanile/hackathon](https://github.com/javanile/hackathon)  - 
 * [javanile/helm-charts](https://github.com/javanile/helm-charts)  :sleepy: - 
 * [javanile/helm-vtiger](https://github.com/javanile/helm-vtiger)  :sleepy: - 
-* [javanile/heroku-curlmail](https://github.com/javanile/heroku-curlmail)  - 
+* [javanile/heroku-curlmail](https://github.com/javanile/heroku-curlmail)  - Send emails via CURL and Heroku
 * [javanile/homebrew-tap](https://github.com/javanile/homebrew-tap)  - 
 * [javanile/jquery-calcview](https://github.com/javanile/jquery-calcview)  - 
 * [javanile/jquery-class](https://github.com/javanile/jquery-class)  - 
 * [javanile/lanspeed](https://github.com/javanile/lanspeed)  - 
 * [javanile/logo](https://github.com/javanile/logo)  - 
 * [javanile/mariadb](https://github.com/javanile/mariadb)  - 
-* [javanile/mush-get-started](https://github.com/javanile/mush-get-started)  - 
+* [javanile/mush-get-started](https://github.com/javanile/mush-get-started)  - 🚀 Mush Get Started!
 * [javanile/myddleware](https://github.com/javanile/myddleware)  :sleepy: - 
 * [javanile/mysql](https://github.com/javanile/mysql)  - 
 * [javanile/mysql.javanile.org](https://github.com/javanile/mysql.javanile.org)  - 
 * [javanile/node](https://github.com/javanile/node)  - 
 * [javanile/olint](https://github.com/javanile/olint)  - 
-* [javanile/openmaintainer](https://github.com/javanile/openmaintainer)  - 
+* [javanile/openmaintainer](https://github.com/javanile/openmaintainer)  - FOSS maintainers network trusted by local groups
 * [javanile/package-manager](https://github.com/javanile/package-manager)  - 
 * [javanile/path.sh](https://github.com/javanile/path.sh)  :sleepy: - 
 * [javanile/php-file](https://github.com/javanile/php-file)  - 
@@ -235,7 +245,9 @@ Plain in-place Jekyll build action to be used in pipelines with a variety of pos
 * [javanile/phpmyadmin](https://github.com/javanile/phpmyadmin)  :sleepy: - 
 * [javanile/powerbar](https://github.com/javanile/powerbar)  - 
 * [javanile/ppa](https://github.com/javanile/ppa)  - 
-* [javanile/r](https://github.com/javanile/r)  - 
+* [javanile/r](https://github.com/javanile/r)  - Rust version management
+Rust Version Manager
+Rust Version Manager
 * [javanile/readme.sh](https://github.com/javanile/readme.sh)  :sleepy: - 
 * [javanile/refine](https://github.com/javanile/refine)  - 
 * [javanile/rust-cask](https://github.com/javanile/rust-cask)  - 
